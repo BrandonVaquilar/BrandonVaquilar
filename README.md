@@ -8,6 +8,21 @@ I build web applications and work with C++ graphics and ARM assembly. The projec
 
 <table>
 <tr>
+<td colspan="2" valign="top">
+
+### OCR Doc Editor
+
+[![The OCR Doc Editor in a browser, fixing a misread name on a faxed MIT License](https://raw.githubusercontent.com/BrandonVaquilar/ocr-doc-editor/main/docs/branding/card.webp)](https://github.com/BrandonVaquilar/ocr-doc-editor#walkthrough)
+
+**Live web app · TypeScript · Tesseract.js · Web Workers**
+
+Reads scanned documents in the browser and underlines the words it isn't sure of, like a spell checker. Fixes are redrawn in the page's own font, while logos, seals and signatures stay as scanned.
+
+[Try the live app](https://ocr.brandonvaquilar.com) · [Source and build instructions](https://github.com/BrandonVaquilar/ocr-doc-editor) · [Walkthrough](https://github.com/BrandonVaquilar/ocr-doc-editor#walkthrough)
+
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### C++ / OpenGL Game Engine
@@ -41,7 +56,7 @@ Image filters, greedy terrain traversal, and a small BASIC-to-assembly compiler,
 
 | Web | Graphics and systems | Development |
 | --- | --- | --- |
-| React, TypeScript, HTML, CSS | C++, C, OpenGL, ARM assembly | Git, Linux, CMake, Make, QEMU |
+| React, TypeScript, Node.js, HTML, CSS | C++, C, OpenGL, ARM assembly | Git, Linux, Playwright, CMake, Make, QEMU |
 
 ## Get in touch
 
