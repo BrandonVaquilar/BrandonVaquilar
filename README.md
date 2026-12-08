@@ -1,12 +1,27 @@
 ![Brandon Vaquilar. Software development: web applications, graphics, and systems.](assets/banner.svg)
 
-I build web applications and work with C++ graphics and ARM assembly. The projects below include real output previews, source code, and reproducible build steps.
+I build web applications and work with C++ graphics and ARM assembly. The projects below include a live demo or real output previews, source code, and reproducible build steps.
 
 [Portfolio](https://brandonvaquilar.com) · [LinkedIn](https://www.linkedin.com/in/brandon-vaquilar) · [Contact](https://brandonvaquilar.com/contact/)
 
 ## Selected work
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+### OCR Doc Editor
+
+[![The OCR Doc Editor fixing a misread name on a faxed MIT License](https://raw.githubusercontent.com/BrandonVaquilar/ocr-doc-editor/main/docs/branding/card.webp)](https://github.com/BrandonVaquilar/ocr-doc-editor#walkthrough)
+
+**Live browser app · TypeScript · Tesseract.js · Web Workers · Node.js**
+
+Reads scanned documents in the browser and underlines the words it isn't sure of, like a spell checker. Fixes are drawn back in the page's own font, while logos, seals, and signatures stay as scanned.
+
+[Try it live](https://ocr.brandonvaquilar.com) · [Source and build instructions](https://github.com/BrandonVaquilar/ocr-doc-editor) · [Walkthrough](https://github.com/BrandonVaquilar/ocr-doc-editor#walkthrough)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
@@ -41,7 +56,7 @@ Image filters, greedy terrain traversal, and a small BASIC-to-assembly compiler,
 
 | Web | Graphics and systems | Development |
 | --- | --- | --- |
-| React, TypeScript, HTML, CSS | C++, C, OpenGL, ARM assembly | Git, Linux, CMake, Make, QEMU |
+| React, TypeScript, HTML, CSS, Node.js, Vite | C++, C, OpenGL, ARM assembly | Git, Linux, CMake, Make, QEMU, Vitest, Playwright |
 
 ## Get in touch
 
